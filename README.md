@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mohamad 👋
 
-<!--
-**MohamadHossen/MohamadHossen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning C++ and I upload my small console games and practice projects here.
 
-Here are some ideas to get you started:
+## C++ projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Rock Paper Scissors game**  
+  Simple console game where the player plays against the computer.  
+  👉 Repository: `cpp-rock-paper-scissors`
+
+- **Math quiz game**  
+  Console game that asks random math questions and calculates the score.  
+  👉 Repository: `cpp-math-quiz-game`
+
+## What I'm focusing on
+
+- C++ basics (conditions, loops, functions)
+- Building small console games
+- Using Git and GitHub to manage my code
+
+## Tools I use
+
+- C++
+- Visual Studio / Code::Blocks
+- Git & GitHub
